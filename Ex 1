@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fashion Trendz - Online Fashion Magazine</title>
+
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            background-color:#f8e8ee;
+            color:#333;
+            margin:20px;
+        }
+
+        h1{
+            text-align:center;
+            color:#c2185b;
+        }
+
+        h2{
+            color:#880e4f;
+        }
+
+        img{
+            border-radius:10px;
+            width:350px;
+        }
+
+        table{
+            width:100%;
+            border-collapse:collapse;
+            margin-top:15px;
+        }
+
+        table,th,td{
+            border:1px solid black;
+        }
+
+        th{
+            background-color:#f48fb1;
+        }
+
+        th,td{
+            padding:10px;
+            text-align:center;
+        }
+
+        div{
+            background:white;
+            padding:15px;
+            margin:15px 0;
+            border-radius:10px;
+        }
+
+        a{
+            color:#d81b60;
+            text-decoration:none;
+        }
+
+        a:hover{
+            color:blue;
+        }
+
+        footer{
+            text-align:center;
+            margin-top:20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- Header Section -->
+<div>
+
+<h1 id="top">Fashion Trendz - Online Fashion Magazine</h1>
+
+<p>
+Welcome to Fashion Trendz, your destination for the latest fashion news,
+style inspiration, seasonal collections, and beauty tips.
+Stay updated with modern trends and celebrity fashion.
+</p>
+
+</div>
+
+<!-- Navigation Section -->
+<div>
+
+<h2>Quick Navigation</h2>
+
+<ul>
+    <li><a href="#trends">Latest Trends</a></li>
+    <li><a href="#brands">Top Brands</a></li>
+    <li><a href="#contact">Contact</a></li>
+</ul>
+
+</div>
+
+<!-- Image Section -->
+<div>
+
+<h2>Featured Fashion</h2>
+
+<a href="#brands">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScMvaDPiWT8NimRnWOMFof9fSOzF7gL1tImgGd3aNehg&s=10"
+         alt="Fashion Model">
+</a>
+
+<p>
+Click the image to explore top fashion brands.
+</p>
+
+</div>
+
+<!-- Paragraph Section -->
+<div id="trends">
+
+<h2>Latest Fashion Trends</h2>
+
+<p>
+Fashion in 2026 focuses on sustainable clothing, oversized jackets,
+pastel shades, stylish sneakers, and eco-friendly accessories.
+</p>
+
+<p>
+The right outfit can boost confidence and help people express their unique sense of style.
+</p>
+
+</div>
+
+<!-- Table Section -->
+<div>
+
+<h2>Popular Fashion Collections</h2>
+
+<table>
+
+<tr>
+<th>Season</th>
+<th>Style</th>
+<th>Color</th>
+</tr>
+
+<tr>
+<td>Summer</td>
+<td>Casual Wear</td>
+<td>Yellow</td>
+</tr>
+
+<tr>
+<td>Winter</td>
+<td>Coats & Jackets</td>
+<td>Brown</td>
+</tr>
+
+<tr>
+<td>Party</td>
+<td>Evening Dresses</td>
+<td>Black</td>
+</tr>
+
+</table>
+
+</div>
+
+<!-- Description List -->
+<div id="brands">
+
+<h2>Top Fashion Brands</h2>
+
+<dl>
+
+<dt><b>Zara</b></dt>
+<dd>Popular for trendy fashion collections.</dd>
+
+<dt><b>H&M</b></dt>
+<dd>Known for stylish clothing and sustainable fashion.</dd>
+
+<dt><b>Gucci</b></dt>
+<dd>Luxury fashion brand with premium products.</dd>
+
+</dl>
+
+</div>
+
+<!-- Ordered Nested List -->
+<div>
+
+<h2>Women's Fashion Categories</h2>
+
+<ol>
+
+<li>Clothing
+    <ol>
+        <li>Dresses</li>
+        <li>Tops</li>
+        <li>Jeans</li>
+    </ol>
+</li>
+
+<li>Footwear
+    <ol>
+        <li>Heels</li>
+        <li>Sneakers</li>
+    </ol>
+</li>
+
+</ol>
+
+</div>
+
+<!-- Unordered Nested List -->
+<div>
+
+<h2>Fashion Accessories</h2>
+
+<ul>
+
+<li>Bags
+    <ul>
+        <li>Handbags</li>
+        <li>Backpacks</li>
+    </ul>
+</li>
+
+<li>Jewellery
+    <ul>
+        <li>Necklaces</li>
+        <li>Earrings</li>
+    </ul>
+</li>
+
+</ul>
+
+</div>
+
+<!-- Hyperlinks Section -->
+<div id="contact">
+
+<h2>Links</h2>
+
+<p>
+External Website:
+<a href="https://www.vogue.com" target="_blank">
+Visit Vogue
+</a>
+</p>
+
+<p>
+Internal Link:
+<a href="#trends">
+Go to Latest Trends
+</a>
+</p>
+
+<p>
+Bookmark Link:
+<a href="#top">
+Back to Top
+</a>
+</p>
+
+<p>
+Email:
+<a href="mailto:fashiontrendz@gmail.com">
+fashiontrendz@gmail.com
+</a>
+</p>
+
+<p>
+Phone:
+<a href="tel:+919876543210">
++91 9876543210
+</a>
+</p>
+
+</div>
+
+<!-- Footer Section -->
+<div>
+
+<footer>
+
+<p>
+© 2026 Fashion Trendz Magazine | Designed using HTML5
+</p>
+
+</footer>
+
+</div>
+
+</body>
+</html>
